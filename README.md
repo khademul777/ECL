@@ -1,1 +1,5 @@
-hi, I am Khademul Islam, for any help like user manual, please txt me in whatsapp 01712998698. 
+Hi,
+I am Md. Khademul Islam, working at ICD Division in a Govt. Bank of Bangladesh. 
+For any help regarding ECL calculator, Please feel free to contact me. 
+khademul@gmail.com; 
++8801712998698
